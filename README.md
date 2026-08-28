@@ -84,7 +84,7 @@ I have hands-on experience in **PCB testing and hardware validation** through my
 <tr>
 <td width="50%" valign="top">
 
-### 🔌 Microcontroller Sensor Interface PCB
+### 🔌 MINI INVERTER PCB
 
 **KiCad • Arduino • PCB Design**
 
